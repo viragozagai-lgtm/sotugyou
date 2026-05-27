@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #121315;
+  --foreground: #f3f4f6;
+  --primary-accent: #3b82f6; /* 上品なブルー */
+  --silver-glow: rgba(200, 220, 255, 0.15);
 }
 
 @theme inline {
@@ -12,15 +14,34 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+  position: relative;
 }
+
+/* スムーズスクロール */
+html {
+  scroll-behavior: smooth;
+}
+
+/* スクロールバーのカスタマイズ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #18191b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #33363a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b4f56;
+}
+
