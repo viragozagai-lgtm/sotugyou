@@ -61,7 +61,7 @@ export default function Home() {
             </div>
             <div>
               <span className="text-sm font-mono tracking-widest text-neutral-400 block">GRADUATION WORK</span>
-              <span className="text-base font-bold text-white tracking-wide">卒業制作発表会</span>
+              <span className="text-base font-bold text-white tracking-wide">卒業制作発表</span>
             </div>
           </div>
 
@@ -204,30 +204,31 @@ export default function Home() {
               title="動画① 三鷹周辺の3D都市再現"
               description="三鷹駅周辺のオープンデータを活用し、高精度なデジタルツイン（3D都市モデル）を再構築。建物のボリューム配置やディテール造形を統合した迫力の立体景観をご覧いただけます。"
               videoSrc="/movie/①三鷹駅出力.mp4"
-              youtubeUrl="https://youtu.be/JF1w9m8dHkA"
+              youtubeUrl="https://www.youtube.com/watch?v=JF1w9m8dHkA"
               tags={["3D都市モデル", "Plateau", "Blender"]}
               duration="0:33"
               location="東京都三鷹市 三鷹駅周辺"
               onPlayClick={() =>
                 handlePlayVideo(
-                  "https://youtu.be/JF1w9m8dHkA",
+                  "https://www.youtube.com/watch?v=JF1w9m8dHkA",
                   "動画① 三鷹周辺の3D都市再現",
                   "三鷹駅周辺の建物配置、GISオープンデータ、地形データをBlender等で取り込み、3Dモデリングおよびカメラワークアニメーションとして出力した作品です。都市の立体感、高密度なレイアウトを余すことなく再現しています。"
                 )
               }
             />
 
+
             {/* 動画カード2: 天候・日の出日の入り再現 */}
             <MovieCard
               title="動画② 2025/12/1〜2026/5/31 気候シミュレーション"
               description="開校期間である半年の時空間データを復元。日々移り変わる三鷹市の気候データと、太陽軌道（日の出・日の入りの光度・角度変化）を仮想的なライティング技術で高精細にシミュレート。"
-              youtubeUrl="https://youtu.be/svAF7eyoIco"
+              youtubeUrl="https://www.youtube.com/watch?v=dRO0mCvF_Uw"
               tags={["気候再現", "太陽軌道", "時空間シミュレーション"]}
               duration="2:28"
               dateRange="2025/12/01 - 2026/05/31"
               onPlayClick={() =>
                 handlePlayVideo(
-                  "https://youtu.be/svAF7eyoIco",
+                  "https://www.youtube.com/watch?v=dRO0mCvF_Uw",
                   "動画② 2025/12/1〜2026/5/31 気候シミュレーション",
                   "2025年12月1日（開校式）から2026年5月31日（修了式）までの三鷹周辺の気候変動や太陽方位をシミュレートした映像です。天候状態の再現とともに、緯度経度から算出した季節ごとの日の出・日の入りの日射の美しさを表現しています。"
                 )
